@@ -29,6 +29,7 @@ import kp3d4 from "../assets/sites/KP3D/kp3d.cl-4.jpeg";
 import eduadapta from "../assets/sites/eduadapta.cl.jpeg";
 import jesusVillena from "../assets/sites/jesusvillenapsicologo.cl.jpeg";
 import opticaDuhalde from "../assets/sites/opticaduhalde.cl.jpeg";
+import ariModa from "../assets/sites/arimoda.cl.jpeg";
 
 export interface Site {
   title: string;
@@ -86,5 +87,11 @@ export const sites: Site[] = [
     domain: "opticaduhalde.cl",
     category: "Óptica",
     pages: [opticaDuhalde],
+  },
+  {
+    title: "Ari Moda y Estilo",
+    domain: "arimoda.cl",
+    category: "Tienda de ropa",
+    pages: [ariModa],
   },
 ];

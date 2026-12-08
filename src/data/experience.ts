@@ -11,8 +11,8 @@ export const experience: ExperienceItem[] = [
   {
     role: "Desarrollador Web (Freelance)",
     company: "FocusTeam",
-    duration: "6 meses",
-    period: "Abril 2026 - Actualidad",
+    duration: "9 meses",
+    period: "Abril 2026 - Diciembre 2026",
     description:
       "Desarrollo sitios web para clientes de la agencia mediante iteración directa hasta el resultado óptimo. Automaticé la optimización de imágenes del equipo (reduciendo espacio en hosting) y construí un formulario para que los clientes suban su catálogo e importen productos directo a la tienda.",
     tags: ["PHP", "WordPress", "Woocommerce", "Elementor", "Python", "React/TS/Supabase"],
