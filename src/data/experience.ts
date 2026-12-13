@@ -14,8 +14,8 @@ export const experience: ExperienceItem[] = [
     duration: "9 meses",
     period: "Abril 2026 - Diciembre 2026",
     description:
-      "Desarrollo sitios web para clientes de la agencia mediante iteración directa hasta el resultado óptimo. Automaticé la optimización de imágenes del equipo (reduciendo espacio en hosting) y construí un formulario para que los clientes suban su catálogo e importen productos directo a la tienda.",
-    tags: ["PHP", "WordPress", "Woocommerce", "Elementor", "Python", "React/TS/Supabase"],
+      "Desarrollo sitios web para clientes de la agencia mediante iteración directa hasta el resultado óptimo. Construí Brief Web, una app donde cada cliente entrega la información de su sitio en un formulario guiado y el equipo sigue el avance desde un panel con roles y descarga todo ordenado en un ZIP. También un formulario para que suban su catálogo e importen productos directo a la tienda.",
+    tags: ["PHP", "WordPress", "Woocommerce", "Elementor", "Next.js", "React/TS/Supabase"],
   },
   {
     role: "Analista Programador Junior",

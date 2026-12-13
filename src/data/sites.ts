@@ -26,6 +26,11 @@ import kp3d2 from "../assets/sites/KP3D/kp3d.cl-2.jpeg";
 import kp3d3 from "../assets/sites/KP3D/kp3d.cl-3.jpeg";
 import kp3d4 from "../assets/sites/KP3D/kp3d.cl-4.jpeg";
 
+import simonaestudio1 from "../assets/sites/SimonaEstudio/1_simonaestudio.cl.jpeg";
+import simonaestudio2 from "../assets/sites/SimonaEstudio/2_simonaestudio.cl.jpeg";
+import simonaestudio3 from "../assets/sites/SimonaEstudio/3_simonaestudio.cl.jpeg";
+import simonaestudio4 from "../assets/sites/SimonaEstudio/4_simonaestudio.cl.jpeg";
+
 import eduadapta from "../assets/sites/eduadapta.cl.jpeg";
 import jesusVillena from "../assets/sites/jesusvillenapsicologo.cl.jpeg";
 import opticaDuhalde from "../assets/sites/opticaduhalde.cl.jpeg";
@@ -45,6 +50,12 @@ export const sites: Site[] = [
     domain: "eduadapta.cl",
     category: "Educación",
     pages: [eduadapta],
+  },
+  {
+    title: "SimonaEstudio",
+    domain: "simonaestudio.cl",
+    category: "Tienda",
+    pages: [simonaestudio1, simonaestudio2, simonaestudio3, simonaestudio4],
   },
   {
     title: "Coffee Center",
