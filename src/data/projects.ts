@@ -17,13 +17,12 @@ import pTitulo6 from "../assets/projects/p.titulo/p.titulo-6.webp";
 import pTitulo7 from "../assets/projects/p.titulo/p.titulo-7.webp";
 import pTitulo8 from "../assets/projects/p.titulo/p.titulo-8.webp";
 
-import doro1 from "../assets/projects/dorodoro/doro1.jpg";
-import doro2 from "../assets/projects/dorodoro/doro2.jpg";
-import doro3 from "../assets/projects/dorodoro/doro3.jpg";
-import doro4 from "../assets/projects/dorodoro/doro4.jpg";
-import doro5 from "../assets/projects/dorodoro/doro5.jpg";
-import doro6 from "../assets/projects/dorodoro/doro6.jpg";
-import doro7 from "../assets/projects/dorodoro/doro7.jpg";
+import doro1 from "../assets/projects/dorodoro/doro1.png";
+import doro2 from "../assets/projects/dorodoro/doro2.png";
+import doro3 from "../assets/projects/dorodoro/doro3.png";
+import doro4 from "../assets/projects/dorodoro/doro4.png";
+import doro5 from "../assets/projects/dorodoro/doro5.png";
+import doro6 from "../assets/projects/dorodoro/doro6.png";
 
 export interface Project {
   slug: string;
@@ -81,9 +80,9 @@ export const projects: Project[] = [
     title: "DoroDoro",
     year: "2025",
     role: "Full-stack",
-    description: "Timer pomodoro de escritorio con temas visuales personalizables. Construido deliberadamente sin framework ni bundler — un solo archivo HTML/JS cargado directo en Electron. 22 descargas orgánicas en itch.io sin promoción.",
-    tags: ["ELECTRON", "JAVASCRIPT", "TAILWIND"],
+    description: "Timer pomodoro de escritorio migrado de Electron a Tauri + Rust: instalador de 82 MB a 2 MB y RAM optimizada. Interfaz en HTML/JS sin framework, actualizaciones automáticas firmadas con CI. +60 descargas orgánicas en itch.io.",
+    tags: ["TAURI", "RUST", "JAVASCRIPT", "TAILWIND", "GITHUB ACTIONS"],
     href: "https://javidev12.itch.io/dorodoro",
-    images: [doro1, doro2, doro3, doro4, doro5, doro6, doro7],
+    images: [doro1, doro2, doro3, doro4, doro5, doro6],
   },
 ];
